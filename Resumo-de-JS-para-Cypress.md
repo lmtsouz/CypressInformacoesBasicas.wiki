@@ -1,0 +1,1 @@
+Resumo de JS para Cypress
