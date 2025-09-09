@@ -1,0 +1,1 @@
+Identificando os tipos de arquivos no cypress
