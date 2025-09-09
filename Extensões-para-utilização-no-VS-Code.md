@@ -1,0 +1,1 @@
+Algumas estensões que auxilia para escrever o código usando o cypress no VS Code
